@@ -4,6 +4,24 @@ Thank you for helping. This list is only useful if every entry is accurate, so p
 
 ## What belongs here
 
+**Scope:** simulation data from engineering physics, meaning the physics that shapes real products:
+
+- Fluid dynamics and aerodynamics
+- Heat transfer
+- Solid and structural mechanics
+- Fluid-structure interaction
+- Combustion and reacting flows
+- Multiphase flows
+- Electromagnetics
+- Acoustics
+- Plasma
+- Electrochemistry
+- Manufacturing processes, such as casting, forming and machining
+
+Multi-physics collections are included when most of their data falls in these areas.
+
+Out of scope: weather and climate, materials and molecular simulation, astrophysics and particle physics.
+
 A dataset can be added if it meets all of these:
 
 - It contains results of physics simulations, or experiments, that people can download or query today.
