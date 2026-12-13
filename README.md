@@ -12,7 +12,6 @@ Licences decide what you can build. CC BY, CC BY-SA, ODC-By, ODbL and MIT allow 
 - [External Aerodynamics](#external-aerodynamics)
 - [Fluids, Heat and Turbulence](#fluids-heat-and-turbulence)
 - [Solid Mechanics and Manufacturing](#solid-mechanics-and-manufacturing)
-- [Related Lists](#related-lists)
 
 ## Multi-Physics Collections
 
