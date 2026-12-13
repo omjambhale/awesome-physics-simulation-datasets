@@ -1,0 +1,44 @@
+name: Suggest a dataset
+description: Suggest a physics simulation dataset for the list.
+title: "Add: "
+labels: ["new dataset"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Dataset name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the dataset page
+    validations:
+      required: true
+  - type: textarea
+    id: contents
+    attributes:
+      label: What it contains
+      description: The physics, number of samples, solver and size, as the source states them.
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence
+      description: Write "not stated" if the source gives none.
+    validations:
+      required: true
+  - type: input
+    id: licence-link
+    attributes:
+      label: Link to where the licence is stated
+  - type: dropdown
+    id: own
+    attributes:
+      label: Did you make this dataset?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
