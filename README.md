@@ -74,6 +74,7 @@ Licences decide what you can build. CC BY, CC BY-SA, ODC-By, ODbL, MIT and Apach
 
 ## Solid and Structural Mechanics
 
+- [AgentFEM Bracket Elasticity](https://huggingface.co/datasets/HaomingLuo/AgentFEM-Bracket-Elasticity) - Three-dimensional bracket CAD, meshes and displacement fields from quadratic finite element simulations with AgentFEM: 176 geometries, 76.6 MB, from Haoming Luo. Licence: CC BY 4.0.
 - [ConcreteShellFEA](https://researchdata.bath.ac.uk/1519/) - Linear and nonlinear ANSYS FEA of concrete thin shells, with buckling factors and stress fields: 20,000, 20,000 and 25,000 shells in three subsets, from the University of Bath. Licence: CC BY 4.0.
 - [DeepJEB](https://huggingface.co/datasets/KAIST-SmartDesignLab/DeepJEB) - FEM of generated jet engine bracket designs under four static load cases plus modal analysis, from an Altair Inspire and SimLab pipeline: 2,138 designs, 171 GB, from KAIST SmartDesignLab. Licence: ODC-By 1.0.
 - [DeepJEB++](https://huggingface.co/datasets/KAIST-SmartDesignLab/DeepJEB-PP) - In-house tetrahedral FE of generatively augmented jet engine bracket designs under four load cases, with displacement and von Mises fields: 15,360 designs, 61.4 GB, from KAIST SmartDesignLab. Licence: ODC-By 1.0.
